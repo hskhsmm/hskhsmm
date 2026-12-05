@@ -11,6 +11,7 @@
 
 | 프로젝트 | 주요 내용 | 개발 기간 |
 | :--- | :--- | :--- |
+| [Delivery Pipeline](https://github.com/hskhsmm/delivery-pipeline) | Jenkins Shared Library로 Gradle 빌드·이미지 발행을 공통화하고, GitOps PR 자동 생성부터 Argo CD 배포·복구까지 검증 | 2026.11 |
 | [내 맘대로<br>캠페인](https://github.com/hskhsmm/1milion-campaign-orchestration-system) | Redis-first 접수와 Kafka 기반 비동기 DB 반영 · 200만 건 정합성 검증 완료 · Terraform·Ansible 운영 자동화 | 2026.03 ~ 2026.11 |
 | [Way To Earth](https://github.com/WayToEarth-Team/WayToEarth_BE) | 러닝 기록을 가상 여정과 크루 활동으로 연결한 소셜 러닝 플랫폼 · 캡스톤디자인 경진대회 수상 | 2025.08 ~ 2025.11 |
 | [캠페인 · v1](https://github.com/hskhsmm/event-driven-batch-kafka-system) | Kafka·Redis·Spring Batch 기반 선착순 이벤트 시스템 · 확장 프로젝트의 초기 버전 | 2025.12 ~ 2026.01 |
