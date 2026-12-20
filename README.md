@@ -45,6 +45,10 @@
 <!-- BLOG-POST-LIST:START -->
 <table width="100%">
 <tr>
+  <td width="92" align="center"><a href="https://hskhsmm.tistory.com/entry/%EB%8B%A4%EB%A5%B8-%EB%85%B8%EB%93%9C%EC%9D%98-Pod%EA%B9%8C%EC%A7%80-%ED%8C%A8%ED%82%B7%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9D%B4%EB%8F%99%ED%95%A0%EA%B9%8C-VXLAN"><img src="https://blog.kakaocdn.net/dn/KpYYM/dJMb993kYkk/Gq7iz2vHZhiVKnXsuExSJk/img.png" width="72" alt="다른 노드의 Pod까지 패킷은 어떻게 이동할까? (VXLAN)"></a></td>
+  <td align="left"><a href="https://hskhsmm.tistory.com/entry/%EB%8B%A4%EB%A5%B8-%EB%85%B8%EB%93%9C%EC%9D%98-Pod%EA%B9%8C%EC%A7%80-%ED%8C%A8%ED%82%B7%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9D%B4%EB%8F%99%ED%95%A0%EA%B9%8C-VXLAN"><strong>다른 노드의 Pod까지 패킷은 어떻게 이동할까? (VXLAN)</strong></a><br/><sub>2026.12.19</sub></td>
+</tr>
+<tr>
   <td width="92" align="center"><a href="https://hskhsmm.tistory.com/entry/%EB%8B%A4%EC%8B%9C-JVM%EC%9D%84-%EA%B3%B5%EB%B6%80%ED%95%9C-%EC%9D%B4%EC%9C%A0-%E2%80%94-JIT-GC-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EB%A9%94%EB%AA%A8%EB%A6%AC"><img src="https://blog.kakaocdn.net/dn/yMZKk/dJMcaa1Lrc2/I5B5P2tgKblcK18Cwkurk0/img.png" width="72" alt="다시 JVM을 공부한 이유 - JIT, GC, 컨테이너 메모리"></a></td>
   <td align="left"><a href="https://hskhsmm.tistory.com/entry/%EB%8B%A4%EC%8B%9C-JVM%EC%9D%84-%EA%B3%B5%EB%B6%80%ED%95%9C-%EC%9D%B4%EC%9C%A0-%E2%80%94-JIT-GC-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EB%A9%94%EB%AA%A8%EB%A6%AC"><strong>다시 JVM을 공부한 이유 - JIT, GC, 컨테이너 메모리</strong></a><br/><sub>2026.11.11</sub></td>
 </tr>
@@ -63,10 +67,6 @@
 <tr>
   <td width="92" align="center"><a href="https://hskhsmm.tistory.com/entry/AMI%EC%97%90-%EB%82%A8%EC%9D%80-%EC%A2%80%EB%B9%84-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%B6%94%EC%A0%81%EA%B8%B0"><img src="https://blog.kakaocdn.net/dn/cUMxbG/dJMcafuMLle/ZrQhJxTG9LNSeKMFOyMfkK/img.png" width="72" alt="AMI에 남은 좀비 컨테이너 추적기"></a></td>
   <td align="left"><a href="https://hskhsmm.tistory.com/entry/AMI%EC%97%90-%EB%82%A8%EC%9D%80-%EC%A2%80%EB%B9%84-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%B6%94%EC%A0%81%EA%B8%B0"><strong>AMI에 남은 좀비 컨테이너 추적기</strong></a><br/><sub>2026.10.05</sub></td>
-</tr>
-<tr>
-  <td width="92" align="center"><a href="https://hskhsmm.tistory.com/entry/Spring-Modulith%EB%A1%9C-%EB%AA%A8%EB%93%88%EB%9F%AC-%EB%AA%A8%EB%86%80%EB%A6%AC%EC%8A%A4%EB%A5%BC-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EB%8A%94-%EC%98%88%EC%8B%9C"><img src="https://blog.kakaocdn.net/dn/ddwF4U/dJMcadwnite/7eghmBcxT9NPUCe3jIHMZK/img.png" width="72" alt="Spring Modulith로 모듈러 모놀리스를 적용해보는 예시"></a></td>
-  <td align="left"><a href="https://hskhsmm.tistory.com/entry/Spring-Modulith%EB%A1%9C-%EB%AA%A8%EB%93%88%EB%9F%AC-%EB%AA%A8%EB%86%80%EB%A6%AC%EC%8A%A4%EB%A5%BC-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EB%8A%94-%EC%98%88%EC%8B%9C"><strong>Spring Modulith로 모듈러 모놀리스를 적용해보는 예시</strong></a><br/><sub>2026.08.30</sub></td>
 </tr>
 </table>
 <!-- BLOG-POST-LIST:END -->
